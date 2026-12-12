@@ -16,14 +16,17 @@
 
 **DiffSentry** reviews pull requests through a queue of signed webhooks, with retries and a prompt-injection gate in front of the model. [Live demo](https://likith2564.github.io/diffsentry/) · [Code](https://github.com/Likith2564/diffsentry)
 
+<a href="https://github.com/Likith2564/llm-gateway"><img src="assets/gateway.svg" width="100%" alt="LLM Gateway gives apps one endpoint for every model, and moves requests to the next provider when one goes down."></a>
+
+**LLM Gateway** adds 1.4 ms at the median and had 0 failures across 216,003 requests in a steady-load test, measured on one laptop against a mock provider. [Benchmarks](https://github.com/Likith2564/llm-gateway/blob/main/BENCHMARKS.md) · [Code](https://github.com/Likith2564/llm-gateway)
+
 ### More work
 
 | Project | What it does |
 | :-- | :-- |
-| [**LLM Gateway**](https://github.com/Likith2564/llm-gateway) | One endpoint for OpenAI, Anthropic and Gemini, with per-tenant budgets, rate limits, failover and caching |
-| [**Incident Agent**](https://github.com/Likith2564/incident-agent) | Investigates a production incident and returns the root cause with evidence, built on Cloudflare |
 | [**Delivery Forecaster**](https://github.com/Likith2564/delivery-forecaster) | Tells you the odds of hitting a deadline, tested on 18,594 work items from six software teams |
 | [**AI Complaint Analyst**](https://github.com/Likith2564/ai-complaint-analyst) | Answers plain-English questions about 28,750 complaints and shows the SQL behind each answer |
+| [**Incident Agent**](https://github.com/Likith2564/incident-agent) | Investigates simulated incidents on Cloudflare: plans, gathers evidence from mock logs, explains the root cause |
 
 ## My stack
 
